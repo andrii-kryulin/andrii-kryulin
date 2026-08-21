@@ -33,19 +33,19 @@ I'm interested in **software engineering, backend development and artificial int
 
 ## 🚀 Featured Projects
 
-### 🧟 Zombie Apocalypse Survival
+### 🧟 [Zombie Apocalypse Survival](https://github.com/andrii-kryulin/Zombie-Apocalypse-Survival)
 A C++ survival game developed during my first year at university, featuring game logic, player progression and interactive gameplay.
 
 **Technologies:** C++
 
-### 🎬 FilmForge
+### 🎬 [FilmForge](https://github.com/andrii-kryulin/FilmForge)
 A movie recommendation web application that integrates with the TMDB API to generate recommendations based on user-selected filters.
 
 Features include asynchronous API requests, movie trailers, recommendation history using `localStorage`, and JSON export.
 
 **Technologies:** HTML, CSS, JavaScript, REST API, JSON
 
-### 🌊 Porthole Thickness Design Tool
+### 🌊 [Porthole Thickness Design Tool](https://github.com/andrii-kryulin/Porthole-Thickness-Design-Tool)
 An interactive engineering calculator that evaluates whether a porthole can withstand pressure at different ocean depths.
 
 The application performs hydrostatic pressure and compressive stress calculations, validates user input and determines the minimum required thickness when necessary.
